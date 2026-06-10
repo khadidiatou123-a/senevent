@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "titre": "Concert acoustique de Youssou Junior",
+    "categorie": "concert",
+    "lieu_nom": "Théâtre National Daniel Sorano",
+    "date_debut": "2026-06-12T20:00:00+00:00",
+    "prix": 5000,
+    "image_url": "https://placehold.co/400x250/1a3a5c/ffffff?text=Concert"
+  },
+  {
+    "id": 2,
+    "titre": "Expo photo : Dakar la nuit",
+    "categorie": "expo",
+    "lieu_nom": "Galerie Le Manège",
+    "date_debut": "2026-06-15T18:00:00+00:00",
+    "prix": 0,
+    "image_url": "https://placehold.co/400x250/ea7d2b/ffffff?text=Expo"
+  },
+  {
+    "id": 3,
+    "titre": "Conférence IA et Innovation",
+    "categorie": "conference",
+    "lieu_nom": "UCAD",
+    "date_debut": "2026-06-18T09:00:00+00:00",
+    "prix": 2000,
+    "image_url": "https://placehold.co/400x250/006699/ffffff?text=Conference"
+  },
+  {
+    "id": 4,
+    "titre": "Atelier Développement Web",
+    "categorie": "atelier",
+    "lieu_nom": "ESMT",
+    "date_debut": "2026-06-20T14:00:00+00:00",
+    "prix": 3000,
+    "image_url": "https://placehold.co/400x250/228b22/ffffff?text=Atelier"
+  },
+  {
+    "id": 5,
+    "titre": "Soutenance Master RETEL",
+    "categorie": "soutenance",
+    "lieu_nom": "FST UCAD",
+    "date_debut": "2026-06-25T10:00:00+00:00",
+    "prix": 0,
+    "image_url": "https://placehold.co/400x250/8b0000/ffffff?text=Soutenance"
+  }
+]
