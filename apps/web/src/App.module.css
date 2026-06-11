@@ -1,0 +1,32 @@
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.titre {
+  color: #1a3a5c;
+}
+
+.bouton {
+  padding: 0.6rem 1.2rem;
+  background: #1a3a5c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: #2a4d70;
+}
+
+.bouton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.compteur {
+  color: #666;
+  margin: 1rem 0;
+}
